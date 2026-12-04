@@ -55,6 +55,9 @@
                                 <a class="playStoreLink" href="{{site.playstore_link}}"><img class="playStore" src="assets/playstore.png"></a>
                             {% endif %}
                             <a class="appStoreLink" href="{{site.appstore_link}}"><img class="appStore" src="assets/appstore.png"></a>
+                            {% if site.fdroid_link %}
+                                <a class="fDroidLink" href="{{site.fdroid_link}}"><img class="fDroid" src="assets/fdroid.png"></a>
+                            {% endif %}
                         </div>
                     </div>
                     {% include features.html %}
